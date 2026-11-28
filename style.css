@@ -363,6 +363,10 @@ section[id],footer[id]{scroll-margin-top:110px}
 @media(max-width:1170px){.apf-mobile-panel>a.apf-media-menu-link{background:#edf7fd;color:#075d96;font-weight:850}.apf-sub-content .apf-work-dropdown .apf-mega-col h3,.apf-work-dropdown .apf-sub-content .apf-mega-col h3{font-size:1.35rem;line-height:1.25;margin:.8rem 0}.apf-work-dropdown .apf-sub-content .apf-mega-col a{font-size:1rem;font-weight:750;padding:.55rem 0}}
 
 /* Uniform Amarta team portrait frames */
-.team-card img{box-sizing:border-box!important;border:2px solid #258cc1!important;border-radius:8px!important;box-shadow:0 3px 10px #0867a733!important;transition:transform .3s ease,box-shadow .3s ease;cursor:pointer}
-.team-card img:hover,.team-card img:active{transform:translateY(-8px);box-shadow:0 10px 20px #0867a744!important}
-@media(prefers-reduced-motion:reduce){.team-card img{transition:none}.team-card img:hover,.team-card img:active{transform:none}}
+#team .team-grid > .team-card > img{box-sizing:border-box!important;border:2px solid #258cc1!important;border-radius:8px!important;box-shadow:0 3px 10px #0867a733!important;transition:transform .3s ease,box-shadow .3s ease;cursor:pointer}
+#team .team-grid > .team-card > img:hover,#team .team-grid > .team-card > img:active{transform:translateY(-8px);box-shadow:0 10px 20px #0867a744!important}
+@media(prefers-reduced-motion:reduce){#team .team-grid > .team-card > img{transition:none}#team .team-grid > .team-card > img:hover,#team .team-grid > .team-card > img:active{transform:none}}
+
+/* Keep group photograph separate from individual portraits. */
+#team > .apf-team-photo,#team .apf-team-photo{width:100%;max-width:960px;margin:0 auto 26px}
+#team .apf-team-photo > img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;transform:none;cursor:default;box-shadow:none;border:0;border-radius:12px}
