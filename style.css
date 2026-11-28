@@ -67,3 +67,9 @@ footer address{margin:.2rem 0 .75rem;font-size:.85rem;font-style:normal}
 .editorial-grid h3{font:700 1.15rem Georgia,serif;margin-bottom:.6rem}
 .editorial-grid p{line-height:1.6;font-size:.95rem}
 @media(max-width:680px){.editorial{padding:2rem 0}}
+
+/* Official APF logo: retained alongside the existing foundation wordmark */
+.brand{display:inline-flex;align-items:center;gap:.75rem}
+.brand-copy{display:block;min-width:0}
+.brand-logo{display:block;flex:none;width:72px;height:72px;object-fit:contain;background:#fff;border-radius:15px;border:2px solid #fff;box-shadow:0 5px 18px rgba(7,55,95,.16)}
+@media(max-width:680px){.brand-logo{width:60px;height:60px}.brand{gap:.6rem}}
