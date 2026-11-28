@@ -361,3 +361,8 @@ section[id],footer[id]{scroll-margin-top:110px}
 .apf-work-dropdown .apf-mega-col a{display:block;font-size:1.08rem;font-weight:750;line-height:1.4;padding:.42rem 0;border-bottom:1px solid #e5eef4}
 .apf-work-dropdown .apf-mega-col a:hover{color:#075d96}
 @media(max-width:1170px){.apf-mobile-panel>a.apf-media-menu-link{background:#edf7fd;color:#075d96;font-weight:850}.apf-sub-content .apf-work-dropdown .apf-mega-col h3,.apf-work-dropdown .apf-sub-content .apf-mega-col h3{font-size:1.35rem;line-height:1.25;margin:.8rem 0}.apf-work-dropdown .apf-sub-content .apf-mega-col a{font-size:1rem;font-weight:750;padding:.55rem 0}}
+
+/* Uniform Amarta team portrait frames */
+.team-card img{box-sizing:border-box!important;border:2px solid #258cc1!important;border-radius:8px!important;box-shadow:0 3px 10px #0867a733!important;transition:transform .3s ease,box-shadow .3s ease;cursor:pointer}
+.team-card img:hover,.team-card img:active{transform:translateY(-8px);box-shadow:0 10px 20px #0867a744!important}
+@media(prefers-reduced-motion:reduce){.team-card img{transition:none}.team-card img:hover,.team-card img:active{transform:none}}
