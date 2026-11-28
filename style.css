@@ -353,3 +353,11 @@ section[id],footer[id]{scroll-margin-top:110px}
 @media(max-width:950px){.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-layout{grid-template-columns:1fr}}
 @media(max-width:640px){.story-grid{grid-template-columns:1fr}.story-intro{align-items:flex-start;flex-direction:column;gap:.8rem}.story-visual{min-height:155px}.story-visual .story-visual-number{font-size:4.4rem}.detail-hero{padding:3rem 0}.detail-main{padding:2.75rem 0}}
 @media(prefers-reduced-motion:reduce){.apf-mobile-toggle[open] .apf-mobile-panel,.apf-nav-drop[open] .apf-mega,.apf-sub[open] .apf-sub-content{animation:none!important}}
+
+/* 2026 APF menu accessibility: clearly separated media and prominent initiative headings */
+.apf-main-nav>a.apf-media-menu-link{color:#fff;font-weight:850;background:rgba(255,255,255,.09)}
+.apf-main-nav>a.apf-media-menu-link:hover{background:#075b95}
+.apf-work-dropdown .apf-mega-col h3{font-size:clamp(1.3rem,1.8vw,1.65rem);line-height:1.2;margin-bottom:.85rem;letter-spacing:-.02em;color:#0c4770}
+.apf-work-dropdown .apf-mega-col a{display:block;font-size:1.08rem;font-weight:750;line-height:1.4;padding:.42rem 0;border-bottom:1px solid #e5eef4}
+.apf-work-dropdown .apf-mega-col a:hover{color:#075d96}
+@media(max-width:1170px){.apf-mobile-panel>a.apf-media-menu-link{background:#edf7fd;color:#075d96;font-weight:850}.apf-sub-content .apf-work-dropdown .apf-mega-col h3,.apf-work-dropdown .apf-sub-content .apf-mega-col h3{font-size:1.35rem;line-height:1.25;margin:.8rem 0}.apf-work-dropdown .apf-sub-content .apf-mega-col a{font-size:1rem;font-weight:750;padding:.55rem 0}}
